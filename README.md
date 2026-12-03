@@ -1,16 +1,103 @@
-## Hi there 👋
 
-<!--
-**Lucasfernandessants/Lucasfernandessants** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Lucas Fernandes Santos 👋</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">Information Systems Student | Software Development | Cybersecurity</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://www.linkedin.com/in/lucas-fernandes-santos-939ba6387/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:lucasfernandessan@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+I'm an Information Systems undergraduate student at the **Federal University of Minas Gerais (UFMG)**, Brazil, with a technical background in Informatics from CEFET-MG.
+
+I'm interested in **Software Development, Cybersecurity, Machine Learning, and Data Analysis**.
+
+Throughout my academic and professional experiences, I've worked with backend development, process automation, web scraping, and cybersecurity research.
+
+I'm always looking to expand my technical knowledge, develop practical solutions, and contribute to challenging projects.
+
+## 🎓 Education
+
+- **Federal University of Minas Gerais (UFMG)**
+  - B.Sc. in Information Systems
+  - 2024 – Expected 2028
+
+- **Federal Center for Technological Education of Minas Gerais (CEFET-MG)**
+  - Technical Degree in Informatics
+  - Completed
+
+## 💼 Professional Experience
+
+**Researcher – Undergraduate Research | UFMG (CCSC Laboratory)**
+
+*October 2025 – September 2026*
+
+- Conducted research in Cybersecurity and Machine Learning.
+- Developed Python-based experiments involving data protection and machine learning models.
+- Performed network traffic analysis using Wireshark.
+
+**Volunteer Developer | PiJunior – UFMG Junior Enterprise**
+
+*November 2024 – November 2025*
+
+- Developed technological solutions focused on improving business processes.
+- Automated integrations and workflows using JavaScript and Google Apps Script.
+
+**Backend Developer Intern | 4mti Soluções LTDA**
+
+*May 2022 – September 2022*
+
+- Developed and maintained backend applications using PHP and SQL databases.
+- Implemented web scraping routines for automated data extraction.
+- Collaborated with the development team in a corporate software development environment.
+
+## 🛠️ Tech Stack
+
+**Programming Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,php,python,html,css" />
+</p>
+
+**Tools & Technologies**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,linux,pycharm,vscode" />
+</p>
+
+- **Databases:** SQL
+- **Automation:** Google Apps Script
+- **Web Scraping:** Playwright
+- **Cybersecurity:** Wireshark
+- **Data Science & Machine Learning:** Pandas, PyTorch
+- **Other Languages:** Assembly, Standard ML (SML), GDScript
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight" alt="GitHub Streak"/>
+</p>
+
+## 🌎 Languages
+
+- Portuguese – Native
+- English – Advanced (Technical Reading)
+
+---
+
+<p align="center">
+  <i>Always learning, building, and exploring new technologies.</i>
+</p>
