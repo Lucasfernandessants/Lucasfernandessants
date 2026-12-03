@@ -16,7 +16,7 @@
 
 ## 👨‍💻 About Me
 
-I'm an Information Systems undergraduate student at the **Federal University of Minas Gerais (UFMG)**, Brazil, with a technical background in Informatics from CEFET-MG.
+I'm an Information Systems undergraduate student at **Universidade Federal de Minas Gerais (UFMG)**, Brazil, with a technical background in Informatics from **Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG)**.
 
 I'm interested in **Software Development, Cybersecurity, Machine Learning, and Data Analysis**.
 
@@ -26,17 +26,17 @@ I'm always looking to expand my technical knowledge, develop practical solutions
 
 ## 🎓 Education
 
-- **Federal University of Minas Gerais (UFMG)**
+- **Universidade Federal de Minas Gerais (UFMG)**
   - B.Sc. in Information Systems
   - 2024 – Expected 2028
 
-- **Federal Center for Technological Education of Minas Gerais (CEFET-MG)**
+- **Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG)**
   - Technical Degree in Informatics
   - Completed
 
 ## 💼 Professional Experience
 
-**Researcher – Undergraduate Research | UFMG (CCSC Laboratory)**
+**Undergraduate Researcher | UFMG – CCSC Laboratory**
 
 *October 2025 – September 2026*
 
@@ -69,26 +69,22 @@ I'm always looking to expand my technical knowledge, develop practical solutions
 
 **Tools & Technologies**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,linux,pycharm,vscode" />
-</p>
-
-- **Databases:** SQL
-- **Automation:** Google Apps Script
-- **Web Scraping:** Playwright
-- **Cybersecurity:** Wireshark
-- **Data Science & Machine Learning:** Pandas, PyTorch
-- **Other Languages:** Assembly, Standard ML (SML), GDScript
+- Databases: SQL
+- Automation: Google Apps Script
+- Web Scraping: Playwright
+- Cybersecurity: Wireshark
+- Data Science & Machine Learning: Pandas, PyTorch
+- Other Languages: Assembly, Standard ML (SML), GDScript
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight" alt="Top Languages"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Lucasfernandessants&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lucasfernandessants&layout=compact&theme=tokyonight" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight" alt="GitHub Streak"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Lucasfernandessants&theme=tokyonight" alt="GitHub Streak"/>
 </p>
 
 ## 🌎 Languages
