@@ -83,8 +83,8 @@ I'm always looking to expand my technical knowledge, develop practical solutions
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Lucasfernandessants&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lucasfernandessants&layout=compact&theme=tokyonight" alt="Top Languages"/>
+  <img height="165" src="./profile/stats.svg" alt="GitHub Stats"/>
+  <img height="165" src="./profile/top-langs.svg" alt="Top Languages"/>
 </p>
 
 <p align="center">
