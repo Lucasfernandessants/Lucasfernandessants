@@ -12,6 +12,10 @@
   </a>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Lucasfernandessants&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+</p>
+
 ---
 
 ## 👨‍💻 About Me
@@ -85,6 +89,13 @@ I'm always looking to expand my technical knowledge, develop practical solutions
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Lucasfernandessants&theme=tokyonight" alt="GitHub Streak"/>
+</p>
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Lucasfernandessants/Lucasfernandessants/output/github-contribution-grid-snake.svg#gh-light-mode-only" alt="GitHub Contribution Snake"/>
+  <img src="https://raw.githubusercontent.com/Lucasfernandessants/Lucasfernandessants/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" alt="GitHub Contribution Snake"/>
 </p>
 
 ## 🌎 Languages
