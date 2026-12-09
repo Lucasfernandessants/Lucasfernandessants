@@ -34,7 +34,7 @@ I'm always looking to expand my technical knowledge, develop practical solutions
   - B.Sc. in Information Systems
   - 2024 – Expected 2028
 
-- **Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG)**
+- **Universidade Federal de Ciência e Inovação de Minas Gerais (UFCI-MG)**
   - Technical Degree in Informatics
   - Completed
 
@@ -85,10 +85,6 @@ I'm always looking to expand my technical knowledge, develop practical solutions
 <p align="center">
   <img height="165" src="./profile/stats.svg" alt="GitHub Stats"/>
   <img height="165" src="./profile/top-langs.svg" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Lucasfernandessants&theme=tokyonight" alt="GitHub Streak"/>
 </p>
 
 ## 🐍 Contribution Snake
